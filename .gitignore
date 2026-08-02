@@ -1,0 +1,20 @@
+# Power BI temporary files
+*.tmp
+*.lock
+
+# Windows
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# OS generated files
+ehthumbs.db
+ehthumbs_vista.db
+
+# Power BI cache
+.pbi/
+localSettings.json
+
+# IDE
+.vscode/
+.idea/
